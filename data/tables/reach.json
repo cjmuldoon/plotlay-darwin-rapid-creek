@@ -1,0 +1,19 @@
+{
+ "reach_100_m": 2999,
+ "reach_km": 3.0,
+ "re_enters_upstream": false,
+ "mouth": [
+  -12.376434,
+  130.865667
+ ],
+ "zone_end": [
+  -12.393743,
+  130.871069
+ ],
+ "scenario": "2100 climate, mean sea level +0.80 m, 1 in 100 year storm tide",
+ "sources": {
+  "zone": "NT Government Darwin Region Storm Surge mapping, 1 in 100 year storm tide, 2100 climate (sea level +0.80 m), CC BY 4.0 (data.nt.gov.au)",
+  "creek": "OpenStreetMap waterway \"Rapid Creek\" (Overpass, 28 Nov 2026), ODbL"
+ },
+ "ground": "\u00a9 Commonwealth of Australia (Geoscience Australia) 5 m LiDAR DEM, CC BY 4.0, and other open terrain models, via \u00a9 Mapterhorn (mapterhorn.com/attribution)"
+}

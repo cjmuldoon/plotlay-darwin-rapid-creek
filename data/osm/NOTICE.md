@@ -1,0 +1,1 @@
+The creek line in this folder is from OpenStreetMap: © OpenStreetMap contributors, available under the Open Database Licence (ODbL 1.0), https://www.openstreetmap.org/copyright. It is kept apart from the other data, which are CC BY 4.0.
