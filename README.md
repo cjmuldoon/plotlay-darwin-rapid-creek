@@ -4,7 +4,9 @@
 level 0.80 m above the nominal 1990 level, and stronger cyclones) runs unbroken 2,999 m up Rapid Creek in
 Darwin's northern suburbs, measured along OpenStreetMap's line of the creek from its mouth (the simplified files here
 give 2,983 m; both are 3.0 km). Beyond that, along the
-stretch measured, the line does not come back into the zone.
+stretch measured, the line does not come back into the zone. Past today's water, the zone round the creek takes in
+**147 ha of land** (153.2 ha less 6.4 ha of water today, OpenStreetMap's water with its coast at mean
+high water).
 
 This is a 2100 scenario, not a map of today's risk. For the homes inside the zones across Darwin, see the
 [storm surge showcase](https://www.getplotlay.com/showcase/darwin-storm-surge/).
@@ -22,9 +24,10 @@ Made with [Plotlay](https://www.getplotlay.com/showcase/darwin-rapid-creek/): fl
 | `data/geometry/storm_tide_2100_1in100_rapid_creek.topojson` | The same for Power BI's Shape Map |
 | `data/geometry/storm_tide_2100_1in100_rapid_creek_wkt.csv` | The same as CSV with WKT, for Power BI's Azure Maps or any table tool |
 | `data/osm/rapid_creek_from_mouth.geojson` | OpenStreetMap's line of the creek from the mouth, 3.3 km (ODbL) |
+| `data/osm/today_water_rapid_creek.geojson` | Today's water round the creek from OpenStreetMap through Plotlay's tiles: water areas, and channel lines with the width used (ODbL) |
 | `data/tables/ground_along_creek.csv` | Ground heights along the line, from Plotlay's terrain tiles |
 | `data/tables/reach.json` | The reach and where the zone ends |
-| `python/darwin_rapid_creek.ipynb` | A notebook that measures the reach again (outputs kept) |
+| `python/darwin_rapid_creek.ipynb` | A notebook that measures the reach and the land added again (outputs kept) |
 | `visuals/` | Stills from the flight in Plotlay's 3D view |
 
 ## Read it carefully
